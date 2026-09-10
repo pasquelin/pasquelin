@@ -17,7 +17,7 @@ Co-founder & CTO of [GoSecure](https://gosecure.fr) · CTO of [RetroRoads](https
 
 **[panels](https://github.com/pasquelin/panels)** — The chassis of a tool application: icon rails, resizable zones, a free centre that takes either draggable tabbed documents or an application route. 8 kB gzipped, zero dependencies, MIT.
 
-**[camera-editor](https://github.com/pasquelin/camera-editor)** — React Native + Expo SDK for capture, editing and export: filters, animated text, stickers, transitions, timeline, background export. Fully headless core.
+**[media-studio](https://github.com/pasquelin/media-studio)** — React Native + Expo SDK for capture, editing and export: filters, animated text, stickers, transitions, timeline, background export. Fully headless core.
 
 ---
 
